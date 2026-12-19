@@ -8,10 +8,12 @@
 
 ## about
 
-CS undergrad @ Manipal University Jaipur — specializing in the intersection of **backend systems** and **applied ML**.
+CS undergrad @ Manipal University Jaipur — specializing in **backend systems** and **applied ML**.
 
-I care about APIs that don't break, pipelines that scale, and code that other people can actually read.  
-Currently building low-latency trading infrastructure at **NevUp AI**.
+---
+
+## stack
+
 
 ---
 
